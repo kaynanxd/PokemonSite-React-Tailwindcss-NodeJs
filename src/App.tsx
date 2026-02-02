@@ -8,7 +8,7 @@ import { HomeGames } from "./sections/HomeGames";
 
 function App() {
   return (
-    <Router>
+    <Router basename="/PokemonSite-React-Tailwindcss-NodeJs">
       <div className="min-h-screen overflow-x-hidden">
         <Navbar />
         
