@@ -1,73 +1,60 @@
-# React + TypeScript + Vite
+# Link Para Acessar O Site
+https://kaynanxd.github.io/PokemonSite-React-Tailwindcss-NodeJs/
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🐉 Pokemon PokeDex & Pokemon Games
 
-Currently, two official plugins are available:
+    é uma plataforma interativa de enciclopédia Pokémon e catálogo de jogos, desenvolvida para oferecer uma experiência visual moderna e fluida. O projeto une o consumo de APIs REST com uma interface responsiva, focada em performance e usabilidade.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠️ Tecnologias Usadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O projeto utiliza as ferramentas mais eficientes do ecossistema React atual:
 
-## Expanding the ESLint configuration
+* **Framework:** [React](https://react.dev/) com [Vite](https://vite.dev/) para um ambiente de desenvolvimento ultra-rápido.
+* **Estilização:** [Tailwind CSS](https://tailwindcss.com/) para um design utilitário, moderno e responsivo.
+* **Linguagem:** [TypeScript](https://www.typescriptlang.org/) garantindo segurança de tipos e melhor manutenção do código.
+* **Consumo de API:** [Axios](https://axios-http.com/) com instâncias personalizadas para chamadas assíncronas.
+* **Roteamento:** [React Router Dom](https://reactrouter.com/) para navegação entre a Pokédex e o Catálogo de Jogos.
+* **Ícones:** [Lucide React](https://lucide.dev/) para uma interface intuitiva e limpa.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* **Pokédex Dinâmica:** Listagem infinita (Infinite Scroll) com suporte a GIFs animados e artes oficiais de alta qualidade.
+* **Busca Global Inteligente:** Barra de pesquisa autônoma na Navbar que filtra Pokémon e Jogos simultaneamente com sugestões em tempo real.
+* **Cards de Detalhes:** Informações técnicas completas, incluindo Base Stats, tipos, fraquezas e linha evolutiva detalhada.
+* **Catálogo de Games:** Exploração de títulos da franquia com dados de plataformas, anos de lançamento e descrições detalhadas integradas via IGDB.
+* **Filtros por Região:** Navegação facilitada pelas gerações clássicas, abrangendo de Kanto até a região de Paldea.
+* **Interface Adaptativa:** Design totalmente otimizado para dispositivos móveis com suporte a renderização de animações pixeladas.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📸 Screenshots
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Abaixo, a demonstração visual das principais funcionalidades do app. 
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+| 1 | 2 | 3 |
+| :---: | :---: | :---: |
+| <img src="./screenshots/1.png"/> | <img src="./screenshots/2.png" /> | <img src="./screenshots/3.png" /> |
+| **Gestor Geral** | **Gestor Ganhos** | **Anotações** |
+| <img src="./screenshots/4.png"/> | <img src="./screenshots/5.png" /> | <img src="./screenshots/6.png" /> |
+| **PopUp Conta** | **Calendário** | **Calendário Cards** |
+
+## 🚀 Como Rodar o Projeto
+
+Para desenvolvedores que desejam explorar ou contribuir com o código:
+
+```bash
+# 1. Clone o repositório
+git clone [https://github.com/kaynanxd/PokemonSite-React-Tailwindcss-NodeJs.git](https://github.com/kaynanxd/PokemonSite-React-Tailwindcss-NodeJs.git)
+
+# 2. Acesse a pasta do projeto
+cd PokemonSite-React-Tailwindcss-NodeJs
+
+# 3. Instale as dependências
+npm install
+
+# 4. Inicie o servidor de desenvolvimento
+npm run dev
