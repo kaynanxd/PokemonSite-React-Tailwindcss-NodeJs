@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme { 
+  --color-background: #ddebed;
+  --color-primary: #ffffff ;
+  --color-border:#b0b0b0;
+  --color-secondary: #d6ffe2 ;
+  --color-card: #ffffff ;
+  --color-text:#000000;
+  --color-muted: #333333;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: "Inter", sans-serif;
+  }
+}
+
+@layer components {
+  .glass {
+    background-color: color-mix(in srgb, var(--color-primary) 50%, transparent);
+    backdrop-filter: blur(16px);
+    border: 1px solid color-mix(in srgb, var(--color-border) 50%, transparent);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 30px
+      color-mix(in srgb, var(--color-primary) 50%, transparent);
+  }
+
+  .glow-border {
+    box-shadow: 0 0 20px
+        color-mix(in srgb, var(--color-primary) 20%, transparent),
+      inset 0 0 20px color-mix(in srgb, var(--color-primary) 5%, transparent);
+  }
+
+}
+
+@layer utilities {
+  @keyframes reveal-card {
+    0% {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      filter: blur(0);
+      transform: translateY(0);
+    }
+  }
+
+    @keyframes reveal-card-left {
+    0% {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateX(20px);
+    }
+    100% {
+      opacity: 1;
+      filter: blur(0);
+      transform: translateX(0);
+    }
+  }
+
+
+  .animate-reveal {
+    animation: reveal-card 0.5s ease-out forwards;
+    animation-delay: var(--delay);
+    opacity: 0; 
+  }
+
+    .animate-reveal-side {
+    animation: reveal-card-left 0.5s ease-out forwards;
+    animation-delay: var(--delay);
+    opacity: 0; 
+  }
+
+  .pixelated {
+  image-rendering: pixelated;
+}
+}
+
