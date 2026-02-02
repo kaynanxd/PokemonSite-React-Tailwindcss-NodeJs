@@ -7,7 +7,7 @@ https://kaynanxd.github.io/PokemonSite-React-Tailwindcss-NodeJs/
 
 ---
 
-## 🛠️ Tecnologias Usadas
+## 🛠️ Tecnologias Usadas 
 
 O projeto utiliza as ferramentas mais eficientes do ecossistema React atual:
 
