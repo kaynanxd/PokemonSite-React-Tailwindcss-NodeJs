@@ -20,7 +20,7 @@ export const Pokemons=() => {
     const [isAnimated, setIsAnimated] = useState(true);
     const observerTarget = useRef(null);
     const [selectedPokemon, setSelectedPokemon] = useState<any | null>(null);
-    const [loadingDetails, setLoadingDetails] = useState(false);
+    const [_, setLoadingDetails] = useState(false);
     const closePopup = () => setSelectedPokemon(null);
 
     //clique no card

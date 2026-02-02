@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Search, Loader2, SearchX } from 'lucide-react';
 import { getFullPokemonDetails, searchMulti } from '../services/pokemonService';
 import { PokemonCard } from './PokemonCard';

@@ -1,5 +1,5 @@
-import { X, TrendingUp } from "lucide-react";
-import React, { Fragment } from 'react';
+import { X, } from "lucide-react";
+import  { Fragment } from 'react';
 
 export const PokemonCard = ({ pokemon, onClose, isAnimated }: any) => {
   if (!pokemon || !pokemon.stats) return null;
